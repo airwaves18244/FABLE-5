@@ -2,6 +2,8 @@
 
 What Anthropic's Claude Fable 5 can offer for **research**, **app development**, **engineering tasks**, and **market trading**.
 
+> **Ready-to-use workflows:** each domain below has a full reusable workflow — spec template, harness config, phased flow, TODO checklist, quality gates, and failure-mode playbook — in [`workflows/`](workflows/README.md). Start with the [universal harness](workflows/00-universal-harness.md).
+
 ---
 
 ## What Fable 5 is
